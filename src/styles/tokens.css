@@ -1,0 +1,27 @@
+:root {
+  /* Exact 6 Aren Vale color styles */
+  --color-ink: #0a0a0a;
+  --color-muted: #737373;
+  --color-bg: #ffffff;
+  --color-border: #e8e8e8;
+  --color-surface: #f2f2f2;
+  --color-subtle: #8c8c8c;
+
+  /* Typography */
+  --font-sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+
+  /* Layout metrics */
+  --header-height: 56px;
+  --gutter: 24px;
+  --max-width: 1464px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (max-width: 809px) {
+  :root {
+    --gutter: 16px;
+    --header-height: 52px;
+  }
+}

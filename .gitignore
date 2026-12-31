@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Raw high-res originals (optimized WebP copies live in public/images/)
+photos/
+
+# OS / editor artifacts
+.DS_Store
+*.local
+.env
+.env.*

@@ -1,4 +1,4 @@
-# Yassine Abou — Marrakech Photography Portfolio
+# Mohamed Yassine Abou El Benna — Marrakech Photography
 
 A minimal, editorial photography portfolio inspired by Aren Vale, built for a Marrakech hospitality, riad/Airbnb, portrait, and desert-experience photographer.
 

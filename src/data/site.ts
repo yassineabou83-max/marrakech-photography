@@ -1,15 +1,15 @@
 export const SITE = {
-  name: 'Yassine Abou',
-  role: 'Photographer',
+  name: 'Mohamed Yassine Abou El Benna',
+  role: 'Marrakech Photography',
   availability: 'Open for commissions, 2026–2027',
   location: 'Marrakech, Morocco',
   timezone: 'Africa/Casablanca',
   email: 'studio@yassineabou.com',
   phone: '+212 600 000 000',
   copyrightYear: 2026,
-  taglineShort: 'Hospitality, stays, portraits',
+  taglineShort: 'Marrakech photography — hospitality, stays, portraits',
   homeBio:
-    'Yassine Abou is a hospitality, interior and portrait photographer in Marrakech, shooting for riads, Airbnbs, restaurants and travelers.',
+    'Mohamed Yassine Abou El Benna — Marrakech photography for riads, Airbnbs, hospitality spaces, editorial portraits and desert experiences.',
   homeHint: 'Scroll or drag to browse, click a frame to open it.',
   socials: [
     { label: 'Instagram', href: 'https://instagram.com/' },
@@ -23,7 +23,7 @@ export const SITE = {
   formEndpoint: '',
   about: {
     practice:
-      'Marrakech-based photographer working mostly with riads, boutique stays, restaurants and portraits. Clients are hosts, hospitality groups, magazines and travelers passing through the Red City. Each shoot begins with morning light in the courtyard and ends with a tight, printed-book edit that lets the space speak.',
+      'Mohamed Yassine Abou El Benna specializes in Marrakech photography for riads, boutique stays, Airbnbs, restaurants and portraits. Clients are hosts, hospitality groups, magazines and travelers passing through the Red City. Each shoot begins with morning light in the courtyard and ends with a tight, printed-book edit that lets the space speak.',
     commissions:
       'Riad & Airbnb interiors, Hospitality & dining, Editorial portraits, Couples & private sessions, Desert & Palmeraie experiences',
     clients:

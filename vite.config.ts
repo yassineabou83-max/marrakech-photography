@@ -18,6 +18,6 @@ function copyIndexTo404() {
 }
 
 export default defineConfig({
-  base: process.env.VITE_BASE_PATH ?? '/marrakech-photography/',
+  base: process.env.VITE_BASE_PATH ?? '/',
   plugins: [react(), copyIndexTo404()],
 });
